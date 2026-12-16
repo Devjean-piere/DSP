@@ -1,0 +1,12 @@
+[package]
+name = "graphic_eq"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+biquad = {path = "../biquad"}
+
+
+[lib]
+path = "src/lib.rs"
+name = "grqphic_eq"

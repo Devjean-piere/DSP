@@ -1,0 +1,9 @@
+[package]
+name = "band_eq_tui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+BandEqProtocol = {path = "../band_eq_protocol"}
+ratatui = "0.30.2"
+crossterm = "0.29.0"

@@ -1,0 +1,3 @@
+[workspace]
+resolver = "2"
+members = ["band_eq", "band_eq_protocol", "band_eq_tui","biquad", "graphic_eq", "protocol"]

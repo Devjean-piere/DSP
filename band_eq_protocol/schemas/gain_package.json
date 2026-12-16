@@ -1,0 +1,69 @@
+{
+  "header": [
+    {
+      "type": "MagicByte",
+      "name": "magic_byte"
+    },
+    {
+      "type": "Options",
+      "name": "msg_type",
+      "value_type": "u8",
+      "options": [
+        {
+          "value": "get",
+          "wire": 1,
+          "payload": "payload1"
+        },
+        {
+          "value": "set",
+          "wire": 2,
+          "payload": "payload2"
+        }, {
+          "value": "get_return",
+          "wire": 3,
+          "payload": "payload3"
+        }
+      ]
+    }
+  ],
+  "payloads": {
+    "payload1": [
+      {
+        "type": "u16",
+        "name": "r_id"
+      }
+    ],
+    "payload2": [
+      {
+        "type": "f32",
+        "name": "gain_low"
+      },
+      {
+        "type": "f32",
+        "name": "gain_mid"
+      },
+      {
+        "type": "f32",
+        "name": "gain_high"
+      }
+    ],
+    "payload3": [
+      {
+        "type": "u16",
+        "name": "r_id"
+      },
+      {
+        "type": "f32",
+        "name": "gain_low"
+      },
+      {
+        "type": "f32",
+        "name": "gain_mid"
+      },
+      {
+        "type": "f32",
+        "name": "gain_high"
+      }
+    ]
+  }
+}

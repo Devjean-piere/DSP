@@ -1,0 +1,21 @@
+[package]
+name = "BandEq"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+biquad = {path = "../biquad"}
+cpal = "0.18.2"
+anyhow = "1.0.105"
+ringbuf = "0.6.0"
+ctrlc = "3.5.4"
+
+BandEqProtocol = {path = "../band_eq_protocol"}
+
+[lib]
+path = "src/lib.rs"
+name = "BandEqLib"
+
+[[bin]]
+path = "src/main.rs"
+name = "band_eq_runner"

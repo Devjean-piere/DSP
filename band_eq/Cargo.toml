@@ -5,12 +5,11 @@ edition = "2024"
 
 [dependencies]
 biquad = {path = "../biquad"}
-cpal = "0.18.2"
 anyhow = "1.0.105"
-ringbuf = "0.6.0"
-ctrlc = "3.5.4"
-
+pipewire = "0.10.1"
+libspa-sys = "0.10.1"
 BandEqProtocol = {path = "../band_eq_protocol"}
+
 
 [lib]
 path = "src/lib.rs"

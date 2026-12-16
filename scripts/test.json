@@ -1,0 +1,529 @@
+{
+  "default": {
+    "node_name": "alsa_output.pci-0000_06_00.3.analog-stereo",
+    "node_id": 45,
+    "ports": [
+      {
+        "name": 66,
+        "id": "playback_FL"
+      },
+      {
+        "name": 67,
+        "id": "playback_FR"
+      }
+    ]
+  },
+  "links": {
+    "110": {
+      "input_node_name": "alsa_output.pci-0000_06_00.3.analog-stereo",
+      "output_node_name": "speech-dispatcher-dummy"
+    },
+    "138": {
+      "input_node_name": "alsa_output.pci-0000_06_00.3.analog-stereo",
+      "output_node_name": "speech-dispatcher-dummy"
+    },
+    "174": {
+      "input_node_name": "alsa_output.pci-0000_06_00.3.analog-stereo",
+      "output_node_name": "ee_soe_output_level"
+    },
+    "173": {
+      "input_node_name": "alsa_output.pci-0000_06_00.3.analog-stereo",
+      "output_node_name": "ee_soe_output_level"
+    },
+    "172": {
+      "input_node_name": "ee_soe_output_level",
+      "output_node_name": "ee_soe_spectrum"
+    },
+    "171": {
+      "input_node_name": "ee_soe_output_level",
+      "output_node_name": "ee_soe_spectrum"
+    },
+    "170": {
+      "input_node_name": "ee_soe_spectrum",
+      "output_node_name": "easyeffects_sink"
+    },
+    "98": {
+      "input_node_name": "ee_soe_spectrum",
+      "output_node_name": "easyeffects_sink"
+    },
+    "155": {
+      "input_node_name": "easyeffects_sink",
+      "output_node_name": "band-eq-dsp"
+    },
+    "175": {
+      "input_node_name": "easyeffects_sink",
+      "output_node_name": "band-eq-dsp"
+    },
+    "165": {
+      "input_node_name": "alsa_output.pci-0000_06_00.3.analog-stereo",
+      "output_node_name": "vesktop"
+    },
+    "160": {
+      "input_node_name": "alsa_output.pci-0000_06_00.3.analog-stereo",
+      "output_node_name": "vesktop"
+    },
+    "100": {
+      "input_node_name": "ee_sie_rnnoise",
+      "output_node_name": "alsa_input.usb-LCS_USB_Audio_KM8_20200508V100-00.mono-fallback"
+    },
+    "122": {
+      "input_node_name": "ee_sie_rnnoise",
+      "output_node_name": "alsa_input.usb-LCS_USB_Audio_KM8_20200508V100-00.mono-fallback"
+    },
+    "182": {
+      "input_node_name": "ee_sie_loudness",
+      "output_node_name": "ee_sie_rnnoise"
+    },
+    "183": {
+      "input_node_name": "ee_sie_loudness",
+      "output_node_name": "ee_sie_rnnoise"
+    },
+    "167": {
+      "input_node_name": "ee_sie_bass_enhancer",
+      "output_node_name": "ee_sie_loudness"
+    },
+    "116": {
+      "input_node_name": "ee_sie_bass_enhancer",
+      "output_node_name": "ee_sie_loudness"
+    },
+    "123": {
+      "input_node_name": "ee_sie_spectrum",
+      "output_node_name": "ee_sie_bass_enhancer"
+    },
+    "149": {
+      "input_node_name": "ee_sie_spectrum",
+      "output_node_name": "ee_sie_bass_enhancer"
+    },
+    "169": {
+      "input_node_name": "ee_sie_output_level",
+      "output_node_name": "ee_sie_spectrum"
+    },
+    "148": {
+      "input_node_name": "ee_sie_output_level",
+      "output_node_name": "ee_sie_spectrum"
+    },
+    "121": {
+      "input_node_name": "easyeffects_source",
+      "output_node_name": "ee_sie_output_level"
+    },
+    "189": {
+      "input_node_name": "easyeffects_source",
+      "output_node_name": "ee_sie_output_level"
+    },
+    "195": {
+      "input_node_name": "vesktop",
+      "output_node_name": "easyeffects_source"
+    },
+    "196": {
+      "input_node_name": "vesktop",
+      "output_node_name": "easyeffects_source"
+    },
+    "200": {
+      "input_node_name": "vesktop.bin",
+      "output_node_name": "kwin_wayland"
+    },
+    "156": {
+      "input_node_name": "band-eq-dsp",
+      "output_node_name": "spotify"
+    },
+    "106": {
+      "input_node_name": "band-eq-dsp",
+      "output_node_name": "spotify"
+    }
+  },
+  "nodes": {
+    "30": "Dummy-Driver",
+    "31": "Freewheel-Driver",
+    "48": "Midi-Bridge",
+    "54": "bluez_midi.server",
+    "34": "alsa_output.usb-LCS_USB_Audio_KM8_20200508V100-00.analog-stereo",
+    "46": "alsa_input.usb-LCS_USB_Audio_KM8_20200508V100-00.mono-fallback",
+    "45": "alsa_output.pci-0000_06_00.3.analog-stereo",
+    "44": "alsa_input.pci-0000_06_00.3.analog-stereo",
+    "77": "easyeffects_sink",
+    "78": "easyeffects_source",
+    "87": "ee_sie_output_level",
+    "92": "ee_sie_spectrum",
+    "124": "ee_soe_output_level",
+    "129": "ee_soe_spectrum",
+    "140": "ee_test_signals",
+    "139": "speech-dispatcher-dummy",
+    "134": "spotify",
+    "118": "band-eq-dsp",
+    "57": "alsa_output.pci-0000_04_00.1.hdmi-stereo",
+    "99": "vesktop",
+    "164": "ee_sie_rnnoise",
+    "177": "ee_sie_loudness",
+    "184": "ee_sie_bass_enhancer",
+    "190": "vesktop",
+    "201": "kwin_wayland",
+    "227": "vesktop.bin"
+  },
+  "ports": {
+    "49": {
+      "node_name": "Midi-Bridge",
+      "node_id": 48,
+      "name": "Midi Through Port-0 (playback)"
+    },
+    "50": {
+      "node_name": "Midi-Bridge",
+      "node_id": 48,
+      "name": "Midi Through Port-0 (capture)"
+    },
+    "55": {
+      "node_name": "bluez_midi.server",
+      "node_id": 54,
+      "name": "in"
+    },
+    "56": {
+      "node_name": "bluez_midi.server",
+      "node_id": 54,
+      "name": "out"
+    },
+    "61": {
+      "node_name": "alsa_output.usb-LCS_USB_Audio_KM8_20200508V100-00.analog-stereo",
+      "node_id": 34,
+      "name": "playback_FL"
+    },
+    "62": {
+      "node_name": "alsa_output.usb-LCS_USB_Audio_KM8_20200508V100-00.analog-stereo",
+      "node_id": 34,
+      "name": "playback_FR"
+    },
+    "63": {
+      "node_name": "alsa_output.usb-LCS_USB_Audio_KM8_20200508V100-00.analog-stereo",
+      "node_id": 34,
+      "name": "monitor_FL"
+    },
+    "64": {
+      "node_name": "alsa_output.usb-LCS_USB_Audio_KM8_20200508V100-00.analog-stereo",
+      "node_id": 34,
+      "name": "monitor_FR"
+    },
+    "65": {
+      "node_name": "alsa_input.usb-LCS_USB_Audio_KM8_20200508V100-00.mono-fallback",
+      "node_id": 46,
+      "name": "capture_MONO"
+    },
+    "66": {
+      "node_name": "alsa_output.pci-0000_06_00.3.analog-stereo",
+      "node_id": 45,
+      "name": "playback_FL"
+    },
+    "67": {
+      "node_name": "alsa_output.pci-0000_06_00.3.analog-stereo",
+      "node_id": 45,
+      "name": "playback_FR"
+    },
+    "68": {
+      "node_name": "alsa_output.pci-0000_06_00.3.analog-stereo",
+      "node_id": 45,
+      "name": "monitor_FL"
+    },
+    "69": {
+      "node_name": "alsa_output.pci-0000_06_00.3.analog-stereo",
+      "node_id": 45,
+      "name": "monitor_FR"
+    },
+    "70": {
+      "node_name": "alsa_input.pci-0000_06_00.3.analog-stereo",
+      "node_id": 44,
+      "name": "capture_FL"
+    },
+    "71": {
+      "node_name": "alsa_input.pci-0000_06_00.3.analog-stereo",
+      "node_id": 44,
+      "name": "capture_FR"
+    },
+    "79": {
+      "node_name": "easyeffects_sink",
+      "node_id": 77,
+      "name": "playback_FL"
+    },
+    "80": {
+      "node_name": "easyeffects_sink",
+      "node_id": 77,
+      "name": "playback_FR"
+    },
+    "81": {
+      "node_name": "easyeffects_sink",
+      "node_id": 77,
+      "name": "monitor_FL"
+    },
+    "82": {
+      "node_name": "easyeffects_sink",
+      "node_id": 77,
+      "name": "monitor_FR"
+    },
+    "83": {
+      "node_name": "easyeffects_source",
+      "node_id": 78,
+      "name": "input_FL"
+    },
+    "84": {
+      "node_name": "easyeffects_source",
+      "node_id": 78,
+      "name": "input_FR"
+    },
+    "85": {
+      "node_name": "easyeffects_source",
+      "node_id": 78,
+      "name": "capture_FL"
+    },
+    "86": {
+      "node_name": "easyeffects_source",
+      "node_id": 78,
+      "name": "capture_FR"
+    },
+    "88": {
+      "node_name": "ee_sie_output_level",
+      "node_id": 87,
+      "name": "input_FL"
+    },
+    "89": {
+      "node_name": "ee_sie_output_level",
+      "node_id": 87,
+      "name": "input_FR"
+    },
+    "90": {
+      "node_name": "ee_sie_output_level",
+      "node_id": 87,
+      "name": "output_FL"
+    },
+    "91": {
+      "node_name": "ee_sie_output_level",
+      "node_id": 87,
+      "name": "output_FR"
+    },
+    "93": {
+      "node_name": "ee_sie_spectrum",
+      "node_id": 92,
+      "name": "input_FL"
+    },
+    "94": {
+      "node_name": "ee_sie_spectrum",
+      "node_id": 92,
+      "name": "input_FR"
+    },
+    "95": {
+      "node_name": "ee_sie_spectrum",
+      "node_id": 92,
+      "name": "output_FL"
+    },
+    "96": {
+      "node_name": "ee_sie_spectrum",
+      "node_id": 92,
+      "name": "output_FR"
+    },
+    "125": {
+      "node_name": "ee_soe_output_level",
+      "node_id": 124,
+      "name": "input_FL"
+    },
+    "126": {
+      "node_name": "ee_soe_output_level",
+      "node_id": 124,
+      "name": "input_FR"
+    },
+    "127": {
+      "node_name": "ee_soe_output_level",
+      "node_id": 124,
+      "name": "output_FL"
+    },
+    "128": {
+      "node_name": "ee_soe_output_level",
+      "node_id": 124,
+      "name": "output_FR"
+    },
+    "130": {
+      "node_name": "ee_soe_spectrum",
+      "node_id": 129,
+      "name": "input_FL"
+    },
+    "131": {
+      "node_name": "ee_soe_spectrum",
+      "node_id": 129,
+      "name": "input_FR"
+    },
+    "132": {
+      "node_name": "ee_soe_spectrum",
+      "node_id": 129,
+      "name": "output_FL"
+    },
+    "133": {
+      "node_name": "ee_soe_spectrum",
+      "node_id": 129,
+      "name": "output_FR"
+    },
+    "141": {
+      "node_name": "ee_test_signals",
+      "node_id": 140,
+      "name": "output_FL"
+    },
+    "142": {
+      "node_name": "ee_test_signals",
+      "node_id": 140,
+      "name": "output_FR"
+    },
+    "105": {
+      "node_name": "speech-dispatcher-dummy",
+      "node_id": 139,
+      "name": "output_FL"
+    },
+    "119": {
+      "node_name": "speech-dispatcher-dummy",
+      "node_id": 139,
+      "name": "output_FR"
+    },
+    "113": {
+      "node_name": "spotify",
+      "node_id": 134,
+      "name": "output_FL"
+    },
+    "120": {
+      "node_name": "spotify",
+      "node_id": 134,
+      "name": "output_FR"
+    },
+    "104": {
+      "node_name": "band-eq-dsp",
+      "node_id": 118,
+      "name": "input_FL"
+    },
+    "108": {
+      "node_name": "band-eq-dsp",
+      "node_id": 118,
+      "name": "input_FR"
+    },
+    "102": {
+      "node_name": "band-eq-dsp",
+      "node_id": 118,
+      "name": "output_FL"
+    },
+    "109": {
+      "node_name": "band-eq-dsp",
+      "node_id": 118,
+      "name": "output_FR"
+    },
+    "43": {
+      "node_name": "alsa_output.pci-0000_04_00.1.hdmi-stereo",
+      "node_id": 57,
+      "name": "playback_FL"
+    },
+    "58": {
+      "node_name": "alsa_output.pci-0000_04_00.1.hdmi-stereo",
+      "node_id": 57,
+      "name": "playback_FR"
+    },
+    "59": {
+      "node_name": "alsa_output.pci-0000_04_00.1.hdmi-stereo",
+      "node_id": 57,
+      "name": "monitor_FL"
+    },
+    "60": {
+      "node_name": "alsa_output.pci-0000_04_00.1.hdmi-stereo",
+      "node_id": 57,
+      "name": "monitor_FR"
+    },
+    "168": {
+      "node_name": "vesktop",
+      "node_id": 99,
+      "name": "output_FL"
+    },
+    "161": {
+      "node_name": "vesktop",
+      "node_id": 99,
+      "name": "output_FR"
+    },
+    "159": {
+      "node_name": "ee_sie_rnnoise",
+      "node_id": 164,
+      "name": "input_FL"
+    },
+    "163": {
+      "node_name": "ee_sie_rnnoise",
+      "node_id": 164,
+      "name": "input_FR"
+    },
+    "158": {
+      "node_name": "ee_sie_rnnoise",
+      "node_id": 164,
+      "name": "output_FL"
+    },
+    "162": {
+      "node_name": "ee_sie_rnnoise",
+      "node_id": 164,
+      "name": "output_FR"
+    },
+    "178": {
+      "node_name": "ee_sie_loudness",
+      "node_id": 177,
+      "name": "input_FL"
+    },
+    "179": {
+      "node_name": "ee_sie_loudness",
+      "node_id": 177,
+      "name": "input_FR"
+    },
+    "180": {
+      "node_name": "ee_sie_loudness",
+      "node_id": 177,
+      "name": "output_FL"
+    },
+    "181": {
+      "node_name": "ee_sie_loudness",
+      "node_id": 177,
+      "name": "output_FR"
+    },
+    "185": {
+      "node_name": "ee_sie_bass_enhancer",
+      "node_id": 184,
+      "name": "input_FL"
+    },
+    "186": {
+      "node_name": "ee_sie_bass_enhancer",
+      "node_id": 184,
+      "name": "input_FR"
+    },
+    "187": {
+      "node_name": "ee_sie_bass_enhancer",
+      "node_id": 184,
+      "name": "output_FL"
+    },
+    "188": {
+      "node_name": "ee_sie_bass_enhancer",
+      "node_id": 184,
+      "name": "output_FR"
+    },
+    "191": {
+      "node_name": "vesktop",
+      "node_id": 190,
+      "name": "input_FL"
+    },
+    "192": {
+      "node_name": "vesktop",
+      "node_id": 190,
+      "name": "input_FR"
+    },
+    "193": {
+      "node_name": "vesktop",
+      "node_id": 190,
+      "name": "monitor_FL"
+    },
+    "194": {
+      "node_name": "vesktop",
+      "node_id": 190,
+      "name": "monitor_FR"
+    },
+    "202": {
+      "node_name": "kwin_wayland",
+      "node_id": 201,
+      "name": "output_1"
+    },
+    "199": {
+      "node_name": "vesktop.bin",
+      "node_id": 227,
+      "name": "input_1"
+    }
+  }
+}
